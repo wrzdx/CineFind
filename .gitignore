@@ -9,7 +9,7 @@ data/raw/
 data/processed/
 artifacts/*.faiss
 artifacts/*.npy
+artifacts/*.npz
 artifacts/*.json
 artifacts/*.csv
 !artifacts/.gitkeep
-
