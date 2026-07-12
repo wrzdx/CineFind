@@ -1,0 +1,7 @@
+query,relevant_genres,notes
+space adventure with aliens,Adventure|Sci-Fi,Free-form intent
+dark psychological crime thriller,Crime|Thriller,Free-form intent
+warm family animation about friendship,Animation|Children,Free-form intent
+historical war drama,Drama|War,Free-form intent
+light romantic comedy,Comedy|Romance,Free-form intent
+
